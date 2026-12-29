@@ -2,6 +2,14 @@
 
 A warm, caring **Full Site Editing (block) WordPress theme** for veterinary clinics and animal hospitals.
 
+## Screenshots
+
+![Home](screenshots/home.png)
+
+![Mobile](screenshots/mobile.png)
+
+Theme preview render from the theme templates, patterns and styles. Photo placeholders stand in for the demo images, which are not included in this repository.
+
 **Design:** soft teal + warm cream, rounded friendly shapes, Playfair Display headings + Inter body.
 
 ## Multipage templates
